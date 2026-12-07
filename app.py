@@ -200,7 +200,7 @@ apps = {
     "Bolsa Família": {"url": "https://bolsafamilia2.streamlit.app/", "icon": "payments"},
     "Contagem de Aulas no Siea": {"url": "https://contagemdeaulasnosiea.streamlit.app/", "icon": "menu_book"},
     "Criação de Horário Escolar": {"url": "https://sistemadecriacaodehorarioescolar.streamlit.app/", "icon": "calendar_month"},
-    "Gerador de Certificados": {"url": "https://certificadosctpm.streamlit.app/", "icon": "calendar"},
+    "Gerador de Certificados": {"url": "https://certificadosctpm.streamlit.app/", "icon": "workspace_premium"},
     "Pontuação no SGE": {"url": "https://conceitosnosge.streamlit.app/", "icon": "bar_chart"},
     "Solicitação de Vagas - Participante": {"url": "https://blackspinal.github.io/Solicitacao_de_Vagas/participante.html", "icon": "person"},
     "Solicitação de Vagas - QR Code": {"url": "https://blackspinal.github.io/Solicitacao_de_Vagas/qrcode.html", "icon": "qr_code_2"},
