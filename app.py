@@ -197,7 +197,7 @@ apps = {
     "Apura Resultado": {"url": "https://apura-resultado-final.streamlit.app/", "icon": "emoji_events"},
     "Avaliação Especial - Notas Lançadas": {"url": "https://avaliacaoespecialverificarnotaslancadas.streamlit.app/", "icon": "grading"},
     "Avaliação Especial - Total de Solicitações": {"url": "https://avaliacaoespecialcontagem.streamlit.app/", "icon": "fact_check"},  
-    "Boletim do Final de Ano: {"url": "https://boletimfinaldeano.streamlit.app/", "icon": "fact_check"},
+    "Boletim do Final de Ano": {"url": "https://boletimfinaldeano.streamlit.app/", "icon": "fact_check"},
     "Bolsa Família": {"url": "https://bolsafamilia2.streamlit.app/", "icon": "payments"},
     "Contagem de Aulas no Siea": {"url": "https://contagemdeaulasnosiea.streamlit.app/", "icon": "menu_book"},
     "Criação de Horário Escolar": {"url": "https://sistemadecriacaodehorarioescolar.streamlit.app/", "icon": "calendar_month"},
